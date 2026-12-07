@@ -6,7 +6,7 @@ A hands-on containers lab that runs a **Transactional Machine Learning (TML)** s
 ![Stack](https://img.shields.io/badge/Stack-Kafka%20%7C%20MariaDB%20%7C%20tmux%20%7C%20Python-blue)
 ![Registry](https://img.shields.io/badge/Registry-Docker%20Hub-0db7ed)
 
-**Last updated:** November 2026
+**Last updated:** November 14 2026
 
 ---
 
